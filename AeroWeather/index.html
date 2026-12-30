@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroWeather</title>
+    <meta name="description" content="Rainy today? check your weather now!">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="Favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://use.hugeicons.com/font/icons.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-900 min-h-screen overflow-hidden">
+
+    <main class="w-full max-w-[300px] rounded-lg shadow-xl bg-white/10">
+
+        <div class="w-40 flex mx-1 p-4 mb-0 text-white">
+           <img src="logo.webp" width="40" alt=""><h1 class="text-lg mt-2 mx-2">AeroWeather</h1>
+        </div>
+
+    <section class="flex justify-center text-white pb-5">
+        <input type="text" id="input" class="rounded-l p-1 h-8 bg-gray-700" placeholder="Search Your Location">
+        
+        <button onclick="check()" class="bg-blue-600 p-1 px-2 rounded-r" aria-label="search">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24" ><path d="M18 10c0-4.41-3.59-8-8-8s-8 3.59-8 8 3.59 8 8 8c1.85 0 3.54-.63 4.9-1.69l5.65 5.65 1.41-1.41-5.65-5.65A8 8 0 0 0 18 10M4 10c0-3.31 2.69-6 6-6s6 2.69 6 6-2.69 6-6 6-6-2.69-6-6"></path></svg>
+        </button>
+    </section>
+
+    <section id="data-container" class="text-white"></section>
+
+    </main>
+
+    
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
